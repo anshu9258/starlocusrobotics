@@ -7,7 +7,7 @@ export const site = {
   email: "starlocusrobotics@gmail.com",
   website: "www.starlocusrobotics.com",
   address: "C-125/129, Arya Nagar, Gorakhpur, UP 273015",
-  founder: { name: "Ashok Singh", role: "Founder & CEO" },
+  founder: { name: "Alok Singh", role: "Founder & CEO" },
 } as const;
 
 export const nav = [
@@ -42,7 +42,7 @@ export const slides = [
 ];
 
 export const team: { name: string; role: string; detail?: string; image?: string }[] = [
-  { name: "Ashok Sharma", role: "Founder", detail: "M.Tech (Electrical Engineering), IIT Kanpur" },
+  { name: "Alok Singh", role: "Founder", detail: "M.Tech (Electrical Engineering), IIT Kanpur" },
   { name: "Hansraj Sharma", role: "Co-Founder", detail: "M.Tech (Computer Science), IIT Roorkee" },
   { name: "Jitendra Bahadur Singh", role: "Supply Chain Management", detail: "Ex-Navy Engineer" },
   { name: "Pooja Chaudhary", role: "Admin", detail: "MBA" },
